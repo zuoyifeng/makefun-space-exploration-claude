@@ -134,7 +134,7 @@ function coverShot(state) {
 }
 
 function scanShot(state) {
-  common(state, { fuel: 47, hull: 72, samples: 6, charted: 4, window: 186 });
+  common(state, { fuel: 47, hull: 72, samples: 10, charted: 4, window: 186 });
   state.ship.x = 3090;
   state.ship.y = 2110;
   state.ship.vx = 62;
@@ -169,7 +169,7 @@ function scanShot(state) {
 }
 
 function discoveryShot(state) {
-  common(state, { fuel: 39, hull: 66, samples: 13, charted: 5, window: 142 });
+  common(state, { fuel: 39, hull: 66, samples: 14, charted: 5, window: 142 });
   state.ship.x = 3130;
   state.ship.y = 2130;
   state.ship.vx = 48;
@@ -213,7 +213,7 @@ function discoveryShot(state) {
 }
 
 function chartShot(state) {
-  common(state, { fuel: 37, hull: 58, samples: 19, charted: 6, window: 118 });
+  common(state, { fuel: 37, hull: 58, samples: 16, charted: 6, window: 118 });
   state.ship.x = 2700;
   state.ship.y = 1850;
   state.ship.angle = -0.75;
