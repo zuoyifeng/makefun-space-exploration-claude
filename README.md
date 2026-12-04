@@ -1,5 +1,9 @@
 # Veil Surveyor
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/zuoyifeng/makefun-space-exploration-claude/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/zuoyifeng/makefun-space-exploration-claude/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 An original space-exploration game for make.fun's **Make the best space exploration game** bounty
 (`best-space-exploration-game-20261204-1200`). It runs as static files in a desktop browser with no
 build step and no network request.
@@ -63,3 +67,8 @@ MIT. See `LICENSE`.
 Every name, line of art, note of sound and rule here is original to this entry. The game itself
 vendors no library, engine or asset, and makes no network request; `vendor/makefun-game.ts` is the
 kit's unchanged hand-in library that `main.ts` uses to write the dossier.
+
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0pee88k3&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
