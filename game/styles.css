@@ -1,0 +1,41 @@
+/* The page is only a frame for the canvas: no scroll, no network fonts, no chrome. The game
+   letterboxes its own 1280x720 stage, so the body just stays out of the way. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #02040a;
+  color: #ece7d8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+  outline: none;
+}
+
+/* Screen readers and anyone watching the page text hear what just changed. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+::selection {
+  background: rgba(103, 227, 207, 0.28);
+  color: #ffffff;
+}

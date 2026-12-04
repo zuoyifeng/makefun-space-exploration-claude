@@ -1,0 +1,7 @@
+# Local hand-in output, never part of the entry
+out/
+out2/
+# Node / OS noise
+node_modules/
+.DS_Store
+*.log

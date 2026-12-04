@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=20261204", "note": "The Meridian beside Cinderhold, the survey log full, Hollowlight Array under the scanner." },
+  { "name": "2-scan.jpg", "query": "?shot=scan&seed=20261204", "note": "Scanning the Choir of Vesper with the beam running and the target card reading 68%." },
+  { "name": "3-discovery.jpg", "query": "?shot=discovery&seed=20261204", "note": "The Choir resolves: survey-complete card, burst, and the find in the log." },
+  { "name": "4-chart.jpg", "query": "?shot=chart&seed=20261204", "note": "The full chart with six of nine sites surveyed and a course laid to the Pale Signal." }
+]
